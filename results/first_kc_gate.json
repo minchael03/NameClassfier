@@ -126,5 +126,8 @@
     "regressed": 7
   },
   "verification_status": "PASS: see original verification",
-  "report": "others/svm_first_kc_gate/svm_first_kc_gate_report.pdf"
+  "report": "others/svm_first_kc_gate/svm_first_kc_gate_report.pdf",
+  "publication_role": "historical_follow_up_not_final_reference",
+  "reference_model": "outputs/svm_cost_diversity_20261206/cost200/model.joblib",
+  "comparison_scope": "paired changes are versus cost200, not the current publication baseline"
 }

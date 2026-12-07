@@ -1,12 +1,13 @@
 {
-  "model": "cost200",
-  "selection": "validation Macro F1",
+  "model": "svm_style_profiles/both",
+  "model_artifact": "outputs/svm_style_profiles_20261204/both/model.joblib",
+  "selection": "validation Macro F1 within svm_style_profiles variants; publication baseline requested by user",
   "common_test_sha256": "a0c26d92b682ed7b9e4cf211948564477bce0b9eab03cd48e7d927cfc6e1a383",
   "common": {
     "n": 30000,
-    "accuracy": 0.9956,
-    "macro_f1": 0.9956002010591556,
-    "weighted_f1": 0.9956002010591556,
+    "accuracy": 0.9955,
+    "macro_f1": 0.9954999376821302,
+    "weighted_f1": 0.9954999376821303,
     "confusion_matrix": [
       [
         9984,
@@ -19,73 +20,83 @@
         1
       ],
       [
-        10,
-        91,
-        9899
+        12,
+        92,
+        9896
       ]
     ],
     "classification_report": {
       "non_korean": {
-        "precision": 0.9976019184652278,
+        "precision": 0.9974025974025974,
         "recall": 0.9984,
-        "f1-score": 0.998000799680128,
+        "f1-score": 0.9979010494752624,
         "support": 10000.0
       },
       "korean": {
-        "precision": 0.989887974620799,
+        "precision": 0.9897898493259318,
         "recall": 0.9985,
-        "f1-score": 0.9941753372828197,
+        "f1-score": 0.9941258462763839,
         "support": 10000.0
       },
       "mixed": {
-        "precision": 0.9993942453306411,
-        "recall": 0.9899,
-        "f1-score": 0.9946244662145189,
+        "precision": 0.9993940618056958,
+        "recall": 0.9896,
+        "f1-score": 0.9944729172947443,
         "support": 10000.0
       },
-      "accuracy": 0.9956,
+      "accuracy": 0.9955,
       "macro avg": {
-        "precision": 0.9956280461388894,
-        "recall": 0.9956,
-        "f1-score": 0.9956002010591556,
+        "precision": 0.995528836178075,
+        "recall": 0.9955000000000002,
+        "f1-score": 0.9954999376821302,
         "support": 30000.0
       },
       "weighted avg": {
-        "precision": 0.9956280461388893,
-        "recall": 0.9956,
-        "f1-score": 0.9956002010591556,
+        "precision": 0.9955288361780751,
+        "recall": 0.9955,
+        "f1-score": 0.9954999376821303,
         "support": 30000.0
       }
     }
   },
-  "common_errors": 132,
+  "common_errors": 135,
   "validation": {
     "n": 484344,
-    "macro_f1": 0.9953040724904488,
+    "macro_f1": 0.9952791449079044,
     "confusion_matrix": [
       [
-        276450,
+        276453,
         203,
-        134
+        131
       ],
       [
         71,
-        191840,
-        28
+        191841,
+        27
       ],
       [
-        19,
-        194,
-        15405
+        20,
+        199,
+        15399
       ]
     ]
   },
   "configuration": {
     "C": 1,
+    "class_weight": "balanced",
     "dual": false,
-    "class2_cost_multiplier": 2,
-    "seed": 42
+    "class2_cost_multiplier": 1,
+    "seed": 42,
+    "features": 332778,
+    "added_features": [
+      "first_body_K_minus_C",
+      "last_body_K_minus_C",
+      "last_body_W_max",
+      "last_body_W_mean",
+      "last_body_K_max",
+      "last_body_C_max"
+    ]
   },
-  "report": "others/svm_cost_diversity/svm_cost_diversity_report.pdf",
+  "report": "others/svm_style_profiles/svm_style_profiles_report.pdf",
   "test_history": "repeatedly inspected common benchmark, not blind evaluation"
 }

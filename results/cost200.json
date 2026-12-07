@@ -1,0 +1,92 @@
+{
+  "model": "cost200",
+  "selection": "validation Macro F1",
+  "common_test_sha256": "a0c26d92b682ed7b9e4cf211948564477bce0b9eab03cd48e7d927cfc6e1a383",
+  "common": {
+    "n": 30000,
+    "accuracy": 0.9956,
+    "macro_f1": 0.9956002010591556,
+    "weighted_f1": 0.9956002010591556,
+    "confusion_matrix": [
+      [
+        9984,
+        11,
+        5
+      ],
+      [
+        14,
+        9985,
+        1
+      ],
+      [
+        10,
+        91,
+        9899
+      ]
+    ],
+    "classification_report": {
+      "non_korean": {
+        "precision": 0.9976019184652278,
+        "recall": 0.9984,
+        "f1-score": 0.998000799680128,
+        "support": 10000.0
+      },
+      "korean": {
+        "precision": 0.989887974620799,
+        "recall": 0.9985,
+        "f1-score": 0.9941753372828197,
+        "support": 10000.0
+      },
+      "mixed": {
+        "precision": 0.9993942453306411,
+        "recall": 0.9899,
+        "f1-score": 0.9946244662145189,
+        "support": 10000.0
+      },
+      "accuracy": 0.9956,
+      "macro avg": {
+        "precision": 0.9956280461388894,
+        "recall": 0.9956,
+        "f1-score": 0.9956002010591556,
+        "support": 30000.0
+      },
+      "weighted avg": {
+        "precision": 0.9956280461388893,
+        "recall": 0.9956,
+        "f1-score": 0.9956002010591556,
+        "support": 30000.0
+      }
+    }
+  },
+  "common_errors": 132,
+  "validation": {
+    "n": 484344,
+    "macro_f1": 0.9953040724904488,
+    "confusion_matrix": [
+      [
+        276450,
+        203,
+        134
+      ],
+      [
+        71,
+        191840,
+        28
+      ],
+      [
+        19,
+        194,
+        15405
+      ]
+    ]
+  },
+  "configuration": {
+    "C": 1,
+    "dual": false,
+    "class2_cost_multiplier": 2,
+    "seed": 42
+  },
+  "report": "others/svm_cost_diversity/svm_cost_diversity_report.pdf",
+  "test_history": "repeatedly inspected common benchmark, not blind evaluation",
+  "publication_role": "historical_follow_up_not_final_reference"
+}

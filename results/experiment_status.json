@@ -20,6 +20,8 @@
       "status": "not_trained"
     }
   },
-  "final_reference": "outputs/svm_cost_diversity_20261206/cost200/model.joblib",
-  "position_performance_claim": "none: fit was interrupted, no validation or common result"
+  "final_reference": "outputs/svm_style_profiles_20261204/both/model.joblib",
+  "position_performance_claim": "none: fit was interrupted, no validation or common result",
+  "reference_at_time_of_abandoned_experiment": "outputs/svm_cost_diversity_20261206/cost200/model.joblib",
+  "publication_baseline_policy": "svm_style_profiles/both as requested by user; historical experiment inputs unchanged"
 }
