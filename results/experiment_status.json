@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07",
+  "status": "stopped_by_user",
+  "reason": "User ended experiments and requested GitHub publication.",
+  "variants": {
+    "no_kc": {
+      "fit_complete": true,
+      "common_test_complete": false,
+      "validation_macro_f1": 0.9943087711538854,
+      "status": "validation_only_not_adopted_no_common_test"
+    },
+    "exact_position": {
+      "fit_complete": false,
+      "common_test_complete": false,
+      "status": "interrupted_no_final_model_or_performance"
+    },
+    "both": {
+      "fit_complete": false,
+      "common_test_complete": false,
+      "status": "not_trained"
+    }
+  },
+  "final_reference": "outputs/svm_cost_diversity_20261206/cost200/model.joblib",
+  "position_performance_claim": "none: fit was interrupted, no validation or common result"
+}

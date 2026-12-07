@@ -1,0 +1,130 @@
+{
+  "status": "complete_verified",
+  "selected_variant": "reference",
+  "common": {
+    "reference": {
+      "all": {
+        "n": 30000,
+        "accuracy": 0.9956,
+        "macro_f1": 0.9956002010591556,
+        "weighted_f1": 0.9956002010591556,
+        "confusion_matrix": [
+          [
+            9984,
+            11,
+            5
+          ],
+          [
+            14,
+            9985,
+            1
+          ],
+          [
+            10,
+            91,
+            9899
+          ]
+        ],
+        "classification_report": {
+          "non_korean": {
+            "precision": 0.9976019184652278,
+            "recall": 0.9984,
+            "f1-score": 0.998000799680128,
+            "support": 10000.0
+          },
+          "korean": {
+            "precision": 0.989887974620799,
+            "recall": 0.9985,
+            "f1-score": 0.9941753372828197,
+            "support": 10000.0
+          },
+          "mixed": {
+            "precision": 0.9993942453306411,
+            "recall": 0.9899,
+            "f1-score": 0.9946244662145189,
+            "support": 10000.0
+          },
+          "accuracy": 0.9956,
+          "macro avg": {
+            "precision": 0.9956280461388894,
+            "recall": 0.9956,
+            "f1-score": 0.9956002010591556,
+            "support": 30000.0
+          },
+          "weighted avg": {
+            "precision": 0.9956280461388893,
+            "recall": 0.9956,
+            "f1-score": 0.9956002010591556,
+            "support": 30000.0
+          }
+        }
+      },
+      "error_count": 132
+    },
+    "gated": {
+      "all": {
+        "n": 30000,
+        "accuracy": 0.9955,
+        "macro_f1": 0.9955004395116928,
+        "weighted_f1": 0.9955004395116929,
+        "confusion_matrix": [
+          [
+            9983,
+            11,
+            6
+          ],
+          [
+            14,
+            9984,
+            2
+          ],
+          [
+            8,
+            94,
+            9898
+          ]
+        ],
+        "classification_report": {
+          "non_korean": {
+            "precision": 0.9978010994502748,
+            "recall": 0.9983,
+            "f1-score": 0.9980504873781555,
+            "support": 10000.0
+          },
+          "korean": {
+            "precision": 0.9895926256318763,
+            "recall": 0.9984,
+            "f1-score": 0.9939768032256459,
+            "support": 10000.0
+          },
+          "mixed": {
+            "precision": 0.9991924086412275,
+            "recall": 0.9898,
+            "f1-score": 0.994474027931277,
+            "support": 10000.0
+          },
+          "accuracy": 0.9955,
+          "macro avg": {
+            "precision": 0.9955287112411262,
+            "recall": 0.9954999999999999,
+            "f1-score": 0.9955004395116928,
+            "support": 30000.0
+          },
+          "weighted avg": {
+            "precision": 0.9955287112411262,
+            "recall": 0.9955,
+            "f1-score": 0.9955004395116929,
+            "support": 30000.0
+          }
+        }
+      },
+      "error_count": 135
+    }
+  },
+  "paired_changes": {
+    "corrected": 4,
+    "regressed": 7
+  },
+  "verification_status": "PASS: see original verification",
+  "report": "others/svm_first_kc_gate/svm_first_kc_gate_report.pdf"
+}

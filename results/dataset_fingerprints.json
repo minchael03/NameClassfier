@@ -1,0 +1,64 @@
+{
+  "dataset": "names-v004-kr3 revised",
+  "splits": {
+    "train": {
+      "rows": 3883091,
+      "labels": {
+        "0": 2210152,
+        "1": 1543719,
+        "2": 129220
+      },
+      "sources": {
+        "wikidata": 218519,
+        "sports_foreign": 85645,
+        "nvidia_foreign": 1928635,
+        "nvidia_korean": 1524288,
+        "aug_western_given_korean_surname": 126004
+      },
+      "sha256": "02469ec9fb0dc2c9ac6a969dd4fcb83792666df8a33e607f1cacc156a532bbbd"
+    },
+    "validation": {
+      "rows": 484344,
+      "labels": {
+        "0": 276787,
+        "1": 191939,
+        "2": 15618
+      },
+      "sources": {
+        "wikidata": 27735,
+        "sports_foreign": 10633,
+        "nvidia_foreign": 241367,
+        "nvidia_korean": 189398,
+        "aug_western_given_korean_surname": 15211
+      },
+      "sha256": "88b2dabc039882310276cc0d7a61364f351cc7b508e7e1130110fcb678781a7a"
+    },
+    "test": {
+      "rows": 421232,
+      "labels": {
+        "0": 266844,
+        "1": 146856,
+        "2": 7532
+      },
+      "sources": {
+        "wikidata": 22720,
+        "sports_foreign": 9319,
+        "nvidia_foreign": 236130,
+        "nvidia_korean": 145752,
+        "aug_western_given_korean_surname": 7311
+      },
+      "sha256": "83cf4cb6f0941ac22494cb962988a93d002029e176b4fee81ca7f08698c03af3"
+    }
+  },
+  "benchmarks": [
+    {
+      "id": "kr3-common-v1",
+      "path": "/home/yojun/NameClassfier/testsets/kr3-common-v1/test.jsonl",
+      "sha256": "a0c26d92b682ed7b9e4cf211948564477bce0b9eab03cd48e7d927cfc6e1a383",
+      "rows": 30000,
+      "text_field": "text",
+      "label_field": "pattern_class"
+    }
+  ],
+  "datasets_included_in_repository": false
+}

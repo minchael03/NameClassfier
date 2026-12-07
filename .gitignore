@@ -1,0 +1,34 @@
+/data/
+/outputs/
+/tmp/
+/work/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+*.joblib
+*.pkl
+*.bin
+*.npy
+*.npz
+*.jsonl
+*.pt
+*.safetensors
+*.zip
+.env
+.env.*
+credentials*.json
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Other team members' material remains local.
+/others/*
+!/others/svm/
+!/others/svm_*/
+
+# Duplicate of the report kept under others/svm/.
+/svm_wikidata_try01_report.pdf
